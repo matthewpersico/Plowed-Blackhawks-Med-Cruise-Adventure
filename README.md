@@ -1,5 +1,5 @@
 <!-- COUNTDOWN_START -->
-# 🌊 The cruise ended 135 days ago. Hope it was amazing for you!
+# 🌊 The cruise ended 136 days ago. Hope it was amazing for you!
 <!-- COUNTDOWN_END -->
 
 ## Info
